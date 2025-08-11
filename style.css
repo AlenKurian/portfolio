@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+body{
+    background-color: #121212;
+    color: #fff;
+    line-height: 1.6;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e1e1e;
+    padding: 20px 50px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 70px;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+ul li a:hover{
+    color: red;
+}
+
+.main{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 60px 50px;
+     background: #1a1a1a;
+}
+
+.info{
+    margin-top: 10%;
+    margin-left: 10%;
+}
+
+.info h1{
+    font-size: 42px;
+    color: white;
+}
+
+.info span{
+    color: #e63946;
+}
+
+.info p{
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.image{
+    width: 300px;
+    height: 50%;
+    position: absolute;
+    bottom: 42%;
+    right: 450px;
+}
+
+.image img{
+    position: absolute;
+    height: 100%;
+    left: 50%;
+    transform: translate(-55%);
+    transition: left 2s ease;
+    bottom: 0;
+}
+
+.p{
+    text-align: center;
+    color: #121212;
+}
+
+h2{
+    text-align: center;
+}
+
+h3{
+    color: #121212;
+}
+
+.p1{
+    color: #121212;
+}
+
+.box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}   
+
+.box img{
+    width:400px;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+}
+
+.box img:hover{
+    scale: 1.1;
+    border: 2px ridge rgb(79, 79, 177);
+    box-shadow: 8px 8px 5px   rgb(144, 121, 139);
+}
+
+.col{
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+     text-align: center;
+     transition: transform 0.3s ease;
+}
+
+
+.col img{
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.awards {
+    background-color: #121212;
+}
+
+.awards ul {
+    display: inline;
+    text-align: center;
+    list-style: none;
+    padding-left: 0;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.contact {
+    background: #121212;
+    text-align: center;
+}
+
+footer {
+    background: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
